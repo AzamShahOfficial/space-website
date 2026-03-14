@@ -1,0 +1,2224 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+   overflow-x: hidden;
+}
+.header{
+    display: flex;
+    justify-content: center;
+}
+.navbar{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+.bars{
+    display: none;
+}
+.logo{
+    padding: 30px 0px 0px;
+}
+.links ul li{
+    display: inline-block;
+    padding: 20px;
+    margin-top: 15px;
+    list-style: none;
+}
+.links a{
+    text-decoration: none;
+    color: black;
+}
+.diff{
+    border: 1px solid black;
+    padding: 12px 30px;
+    background-color: black;
+    border-radius: 15px;
+    box-shadow: 0px 19px 45px -10px #0D0F1280;
+}
+
+/* TEXT AREA START */
+
+
+.area-cantainer{
+    display: flex;
+    justify-content: center;
+    padding-top: 60px;
+}
+.area-box{
+    width: 90%;
+    height: 533px;
+    background-image: url(images/Rectangle\ 3.png);
+    background-position: center;
+    background-size: cover;
+    border-radius: 40px;
+}
+.area-head h1{
+    font-size: 54px;
+    font-weight: 800;
+    color: #ffff;
+    padding: 60px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+.man img{
+    width: 650px;
+    height: 650px;
+    position: absolute;
+    top: 145px;
+    left: 500px;
+}
+.ex-box{
+    border: 1px solid #ffff;
+    background-color: #ffff;
+    width: 200px;
+    height: 125px;
+    position: absolute;
+    left: 900px;
+    padding: 15px 20px 0px;
+    border-radius: 24px;
+    box-shadow: 0px 4px 4px 0px #FFFFFF40;
+    box-shadow: 0px 20px 39px -12px #63757C66;
+}
+.eximg{
+    display: flex;
+}
+.eximg p{
+    margin: 15px 0px 0px;
+}
+.eximg2{
+    margin-top: 20px;
+}
+.second-box{
+    border: 1px solid #ffff;
+    background-color: #ffff;
+    width: 220px;
+    height: 145px;
+    position: absolute;
+    left: 513px;
+    padding: 20px 20px 0px;
+    box-shadow: 0px 20px 39px -12px #63757C66;
+    border-radius: 24px;
+    top: 550px;
+}
+.fimg{
+    display: flex;
+}
+.images{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin: 20px 0px;
+}
+.images img{
+    width: 120px;
+}
+.two img{
+    width: 85px;
+    margin-top: -10px;
+}
+.fimg p{
+    margin: 15px 0px 0px;
+}
+.black{
+    position: absolute;
+    top: 780px;
+    left: 600px;
+}
+.black img{
+    width: 460px;
+}
+.desc p{
+    font-size: 18px;
+    font-weight: 500;
+    margin: 20px 75px 0px;
+}
+.btns{
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+    margin: 40px 75px 0px;
+}
+.fbtn{
+    border: 1px solid black;
+    background-color: black;
+    padding: 13px 35px;
+    border-radius: 10px;
+    box-shadow: 0px 19px 45px -10px #0D0F1280;
+}
+.fbtn a{
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    color: #ffff;
+    margin-top: 3px;
+}
+.sbtn a{
+    text-decoration: none;
+    color: #020305;
+    font-size: 20px;
+    font-weight: 600px;
+    position: relative;
+    top: -13px;
+}
+.sbtn img{
+    margin: 5px 10px 0px;
+}
+
+
+/* LOGO SEACTONND */
+
+
+ .logo-cantainer{
+    display: flex;
+    justify-content: center;
+    margin-top: 120px;
+ }
+ .logo-box{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ }
+ .flogo img{
+   width: 300px !important;
+ }
+ .slogo img{
+    width: 100px;
+    margin-right: 30px;
+ }
+ .tlogo img{
+    width: 200px;
+ }
+ .dlogo img{
+    width: 300px;
+ }
+
+ /* JOIN CANTAINERV */
+
+ .join-cantainer{
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+ }
+ .join-box{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+ }
+ .other{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 50%;
+    gap: 70px 0px;
+ }
+ .box1{
+    width: 250px;
+ }
+ .jhead h1{
+    color: #020305;
+    font-size: 55px;
+    font-weight: 800;
+    font-family: "Plus Jakarta Sans", sans-serif;
+ }
+ .jhead h4{
+    margin-top: 15px;
+    margin-left: 5px;
+    font-size: 24px;
+    font-weight: 800;
+    color: #020305;
+    font-family: "Plus Jakarta Sans", sans-serif;
+ }
+ .jdesc p{
+    margin: 15px 5px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #171E27;
+    font-family: "Plus Jakarta Sans", sans-serif;
+ }
+
+ /* <!-- EARTH SECTIONG --> */
+
+ .earth-cantainer{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+ }
+ .earth-box{
+    width: 90%;
+    height: 500px;
+    background-image: url(images/Rectangle\ 8.png);
+    background-position: canter;
+    background-size: cover;
+    border-radius: 25px;
+    position: relative;
+ }
+ .earth-head h1{
+    color: #ffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-weight: 800;
+    margin-top: 90px;
+    text-align: center;
+    font-family: "Plus Jakarta Sans", sans-serif;
+ }
+ .moon{
+    width: 90%;
+    display: flex;
+    position: absolute;
+    top: 380px;
+    left: 60px;
+    justify-content: space-between;
+ }
+ .cantainerfirst{
+    border: 1px solid #ffff;
+    background-color: #ffff;
+    width: 24%;
+    height: 270px;
+    box-shadow: 0px 20px 39px -12px #63757C33;
+    padding: 40px 40px 0px;
+    border-radius: 24px;
+ }
+ .chead h1{
+    color: #A9C2CB;
+    font-size: 54px;
+    font-weight: 800;
+    font-family: "Plus Jakarta Sans", sans-serif;
+ }
+ .tittle-head h4{
+    color: #020305;
+    font-size: 16px;
+    font-weight: 800;
+    margin-top: 15px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+ }
+ .cantainerdesc p{
+    color: #171E27;
+    font-size: 12px;
+    font-weight: 500;
+    margin: 20px 0px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+ }
+
+ /* <!-- EARTH2 CANTAINER --> */
+
+ .earth2-cantainer{
+    display: flex;
+    justify-content: center;
+    margin-top: 300px;
+ }
+ .earth2-box{
+    width: 90%;
+    height: 500px;
+    background-image: url(images/Rectangle\ 504.png);
+    background-position: center;
+    background-size: cover;
+    border-radius: 25px;
+    position: relative;
+ }
+ .earth2-head h1{
+    color: #fff;
+    margin: 150px 120px 0px;
+    font-size: 64px;
+    font-weight: 800;
+    font-family: "Plus Jakarta Sans", sans-serif;
+ }
+ .earth2-desc p{
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    margin: 20px 120px 0px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+ }
+ .sbar{
+    display: flex;
+    margin: 45px 120px 0px;
+ }
+ .search{
+    border: 1px solid #fff;
+    background-color: #fff;
+    width: 40%;
+    padding: 18px;
+    border-radius: 13px;
+ }
+ .search input{
+    border: 0;
+    outline: none;
+    background: transparent;
+ }
+ .ebtn{
+    border: 1px solid #A9C2CB;
+    background-color: #A9C2CB;
+    width: 15%;
+    border-radius: 13px;
+    margin-left: 15px;
+ }
+ .ebtn a{
+    text-decoration: none;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    margin-top: 19px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+ }
+
+ .footer{
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+ }
+ .footer-box{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+ }
+ .ologo img{
+    width: 114px;
+    padding: 20px;
+ }
+ .flinks ul li{
+    display: inline-block;
+    list-style: none;
+    padding: 20px;
+ }
+ .flinks a{
+    text-decoration: none;
+    color: #020305;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 13px;
+ }
+ .diff-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 15px;
+    margin-top: 5px;
+ }
+ .diff-links a{
+    text-decoration: none;
+    color: #020305;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 13px;
+ }
+ .lastpera{
+    text-align: center;
+    padding: 20px 0px;
+ }
+ .lastpera a{
+    text-decoration: none;
+    color: #5C5050;
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:1199px) and (min-width:992px){
+
+    /* TEXT AREA START */
+
+    .area-cantainer{
+        display: flex;
+        justify-content: center;
+        padding-top: 60px;
+    }
+    .area-box{
+        width: 90%;
+        height: 500px;
+        background-image: url(images/Rectangle\ 3.png);
+        background-position: center;
+        background-size: cover;
+        border-radius: 40px;
+    }
+    .area-head h1{
+        font-size: 64px;
+        font-weight: 800;
+        color: #ffff;
+        padding: 60px;
+    }
+    .man img{
+        width: 530px;
+        height: 530px;
+        position: absolute;
+        top: 300px;
+        left: 600px;
+    }
+    .ex-box{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 180px;
+        height: 125px;
+        position: absolute;
+        left: 900px;
+        padding: 15px 20px 0px;
+        border-radius: 24px;
+        box-shadow: 0px 4px 4px 0px #FFFFFF40;
+        box-shadow: 0px 20px 39px -12px #63757C66;
+    }
+    .eximg{
+        display: flex;
+    }
+    .eximg p{
+        margin: 15px 0px 0px;
+    }
+    .eximg2{
+        margin-top: 20px;
+    }
+    .second-box{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 190px;
+        height: 145px;
+        position: absolute;
+        left: 570px;
+        padding: 20px 20px 0px;
+        box-shadow: 0px 20px 39px -12px #63757C66;
+        border-radius: 24px;
+        top: 550px;
+    }
+    .fimg{
+        display: flex;
+    }
+    .images{
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        margin: 20px 0px;
+    }
+    .images img{
+        width: 100px;
+    }
+    .two img{
+        width: 75px;
+        margin-top: -15px;
+    }
+    .fimg p{
+        margin: 15px 0px 0px;
+    }
+    .black{
+        position: absolute;
+        top: 800px;
+        left: 650px;
+    }
+    .black img{
+        width: 400px;
+    }
+    .desc p{
+        font-size: 15px;
+        font-weight: 500;
+        margin: 20px 75px 0px;
+    }
+    .btns{
+        width: 34%;
+        display: flex;
+        justify-content: space-between;
+        margin: 40px 75px 0px;
+    }
+    .fbtn{
+        border: 1px solid black;
+        background-color: black;
+        padding: 13px 35px;
+        border-radius: 10px;
+        box-shadow: 0px 19px 45px -10px #0D0F1280;
+    }
+    .fbtn a{
+        display: flex;
+        justify-content: center;
+        text-decoration: none;
+        color: #ffff;
+        margin-top: 3px;
+    }
+    .sbtn a{
+        text-decoration: none;
+        color: #020305;
+        font-size: 20px;
+        font-weight: 600px;
+        position: relative;
+        top: -13px;
+    }
+    .sbtn img{
+        margin: 5px 10px 0px;
+    }
+
+    /* LOGO SEACTONND */
+
+    .logo-cantainer{
+        display: flex;
+        justify-content: center;
+        margin-top: 120px;
+     }
+     .logo-box{
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+     }
+     .flogo img{
+        width: 250px;
+     }
+     .slogo img{
+        width: 100px;
+        margin-right: 30px;
+     }
+     .tlogo img{
+        width: 200px;
+     }
+     .dlogo img{
+        width: 270px;
+     }
+
+     .other{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        width: 50%;
+        gap: 70px 0px;
+     }
+     .box1{
+        width: 200px;
+     }
+     .jhead h1{
+        color: #020305;
+        font-size: 44px;
+        font-weight: 800;
+     }
+     .jhead h4{
+        margin-top: 15px;
+        margin-left: 5px;
+        font-size: 20px;
+        font-weight: 800;
+        color: #020305;
+     }
+     .jdesc p{
+        margin: 15px 5px;
+        font-size: 12px;
+        font-weight: 500;
+        color: #171E27;
+     }
+     .jimg img{
+        width: 70px;
+     }
+
+
+     /* <!-- EARTH SECTIONG --> */
+
+     .earth-cantainer{
+        display: flex;
+        justify-content: center;
+        margin-top: 100px;
+     }
+     .earth-box{
+        width: 90%;
+        height: 430px;
+        background-image: url(images/Rectangle\ 8.png);
+        background-position: canter;
+        background-size: cover;
+        border-radius: 25px;
+        position: relative;
+     }
+     .earth-head h1{
+        color: #ffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 48px;
+        font-weight: 800;
+        margin-top: 90px;
+        text-align: center;
+     }
+     .moon{
+        width: 90%;
+        display: flex;
+        position: absolute;
+        top: 300px;
+        left: 50px;
+        justify-content: space-between;
+     }
+     .cantainerfirst{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 22%;
+        height: 200px;
+        box-shadow: 0px 20px 39px -12px #63757C33;
+        padding: 40px 40px 0px;
+        border-radius: 24px;
+     }
+     .chead h1{
+        color: #A9C2CB;
+        font-size: 44px;
+        font-weight: 800;
+     }
+     .tittle-head h4{
+        color: #020305;
+        font-size: 13px;
+        font-weight: 800;
+        margin-top: 15px;
+     }
+     .cantainerdesc p{
+        color: #171E27;
+        font-size: 10px;
+        font-weight: 500;
+        margin: 20px 0px;
+     }
+     .ebtn{
+        border: 1px solid #A9C2CB;
+        background-color: #A9C2CB;
+        width: 15%;
+        border-radius: 13px;
+        margin-left: 15px;
+     }
+     .ebtn a{
+        text-decoration: none;
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        margin-top: 19px;
+     }
+
+     .footer-box{
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+     }
+     .lastpera{
+        text-align: start;
+        margin-left: 80px;
+     }
+
+}
+
+@media (max-width:991px) and (min-width:768px){
+    .links{
+        display: none;
+    }
+    .bars{
+        display: block;
+        margin: 25px 0px;
+    }
+    .bars img{
+        width: 40px;
+    }
+
+    /* TEXT AREA START */
+
+    .area-cantainer{
+        display: flex;
+        justify-content: center;
+        padding-top: 60px;
+    }
+    .area-box{
+        width: 90%;
+        height: 600px;
+        background-image: url(images/Rectangle\ 3.png);
+        background-position: center;
+        background-size: cover;
+        border-radius: 40px;
+    }
+    .area-head h1{
+        font-size: 50px;
+        font-weight: 800;
+        color: #ffff;
+        padding: 60px;
+    }
+    .man img{
+        width: 530px;
+        height: 530px;
+        position: absolute;
+        top: 400px;
+        left: 180px;
+    }
+    .ex-box{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 200px;
+        height: 125px;
+        position: absolute;
+        left: 540px;
+        padding: 15px 20px 0px;
+        border-radius: 24px;
+        box-shadow: 0px 4px 4px 0px #FFFFFF40;
+        box-shadow: 0px 20px 39px -12px #63757C66;
+        top: 600px;
+    }
+    .eximg{
+        display: flex;
+    }
+    .eximg p{
+        margin: 15px 0px 0px;
+    }
+    .eximg2{
+        margin-top: 20px;
+    }
+    .second-box{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 190px;
+        height: 145px;
+        position: absolute;
+        left: 130px;
+        padding: 20px 20px 0px;
+        box-shadow: 0px 20px 39px -12px #63757C66;
+        border-radius: 24px;
+        top: 680px;
+    }
+    .fimg{
+        display: flex;
+    }
+    .images{
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        margin: 20px 0px;
+    }
+    .images img{
+        width: 100px;
+    }
+    .two img{
+        width: 75px;
+        margin-top: -15px;
+    }
+    .fimg p{
+        margin: 15px 0px 0px;
+    }
+    .black{
+        position: absolute;
+        top: 880px;
+        left: 260px;
+    }
+    .black img{
+        width: 400px;
+    }
+    .desc p{
+        font-size: 15px;
+        font-weight: 500;
+        margin: 280px 75px 0px;
+    }
+    .btns{
+        width: 43%;
+        display: flex;
+        justify-content: space-between;
+        margin: 40px 75px 0px;
+    }
+    .fbtn{
+        border: 1px solid black;
+        background-color: black;
+        padding: 13px 35px;
+        border-radius: 10px;
+        box-shadow: 0px 19px 45px -10px #0D0F1280;
+    }
+    .fbtn a{
+        display: flex;
+        justify-content: center;
+        text-decoration: none;
+        color: #ffff;
+        margin-top: 3px;
+    }
+    .sbtn a{
+        text-decoration: none;
+        color: #020305;
+        font-size: 20px;
+        font-weight: 600px;
+        position: relative;
+        top: -13px;
+    }
+    .sbtn img{
+        margin: 5px 10px 0px;
+    }
+
+    /* LOGO SEACTONND */
+
+    .logo-cantainer{
+        display: flex;
+        justify-content: center;
+        margin-top: 120px;
+     }
+     .logo-box{
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+     }
+     .flogo img{
+        width: 200px;
+     }
+     .slogo img{
+        width: 80px;
+        margin-right: 30px;
+     }
+     .tlogo img{
+        width: 150px;
+     }
+     .dlogo img{
+        width: 220px;
+     }
+
+
+     .join-box{
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+     }
+     .other{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        width: 90%;
+        gap: 70px 0px;
+        margin-top: 50px;
+     }
+     .box1{
+        width: 300px;
+     }
+     .jhead h1{
+        color: #020305;
+        font-size: 54px;
+        font-weight: 800;
+     }
+     .jhead h4{
+        margin-top: 15px;
+        margin-left: 5px;
+        font-size: 22px;
+        font-weight: 800;
+        color: #020305;
+     }
+     .jdesc p{
+        margin: 15px 5px;
+        font-size: 13px;
+        font-weight: 500;
+        color: #171E27;
+     }
+     .jimg img{
+        width: 70px;
+     }
+
+
+     /* <!-- EARTH SECTIONG --> */
+
+     .earth-cantainer{
+        display: flex;
+        justify-content: center;
+        margin-top: 100px;
+     }
+     .earth-box{
+        width: 90%;
+        height: 430px;
+        background-image: url(images/Rectangle\ 8.png);
+        background-position: canter;
+        background-size: cover;
+        border-radius: 25px;
+        position: relative;
+     }
+     .earth-head h1{
+        color: #ffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 30px;
+        font-weight: 800;
+        margin-top: 90px;
+        text-align: center;
+     }
+     .moon{
+        width: 90%;
+        display: flex;
+        position: absolute;
+        top: 300px;
+        left: 50px;
+        justify-content: space-between;
+     }
+     .cantainerfirst{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 19%;
+        height: 160px;
+        box-shadow: 0px 20px 39px -12px #63757C33;
+        padding: 40px 40px 0px;
+        border-radius: 24px;
+     }
+     .chead h1{
+        color: #A9C2CB;
+        font-size: 35px;
+        font-weight: 800;
+     }
+     .tittle-head h4{
+        color: #020305;
+        font-size: 8px;
+        font-weight: 800;
+        margin-top: 15px;
+     }
+     .cantainerdesc p{
+        color: #171E27;
+        font-size: 7px;
+        font-weight: 500;
+        margin: 20px 0px;
+     }
+     .ebtn{
+        border: 1px solid #A9C2CB;
+        background-color: #A9C2CB;
+        width: 18%;
+        border-radius: 13px;
+        margin-left: 15px;
+     }
+     .ebtn a{
+        text-decoration: none;
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        margin-top: 19px;
+     }
+     .earth2-desc p{
+        font-size: 15px;
+     }
+     /* * <!-- EARTH2 CANTAINER --> */ */
+
+ .earth2-cantainer{
+    display: flex;
+    justify-content: center;
+    margin-top: 300px;
+ }
+ .earth2-box{
+    width: 90%;
+    height: 500px;
+    background-image: url(images/Rectangle\ 504.png);
+    background-position: center;
+    background-size: cover;
+    border-radius: 25px;
+    position: relative;
+ }
+ .earth2-head h1{
+    color: #fff;
+    margin: 150px 120px 0px;
+    font-size: 44px;
+    font-weight: 800;
+    font-family: "Plus Jakarta Sans", sans-serif;
+ }
+ .earth2-desc p{
+    color: #fff;
+    font-size: 13px;
+    font-weight: 400;
+    margin: 20px 120px 0px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+ }
+ .sbar{
+    display: flex;
+    margin: 45px 120px 0px;
+ }
+ .search{
+    border: 1px solid #fff;
+    background-color: #fff;
+    width: 40%;
+    padding: 18px;
+    border-radius: 13px;
+ }
+ .search input{
+    border: 0;
+    outline: none;
+    background: transparent;
+ }
+ .ebtn{
+    border: 1px solid #A9C2CB;
+    background-color: #A9C2CB;
+    width: 20%;
+    border-radius: 13px;
+    margin-left: 15px;
+ }
+ .ebtn a{
+    text-decoration: none;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    margin-top: 19px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+ }
+
+ .footer{
+   display: flex;
+   justify-content: center;
+   margin-top: 80px;
+}
+.footer-box{
+   width: 90%;
+   display: flex;
+   justify-content: space-between;
+   flex-direction: column;
+}
+.ologo img{
+   width: 114px;
+   padding: 20px;
+}
+.flinks ul li{
+   display: inline-block;
+   list-style: none;
+   padding: 20px;
+}
+.flinks a{
+   text-decoration: none;
+   color: #020305;
+   font-family: "Plus Jakarta Sans", sans-serif;
+   font-size: 13px;
+}
+.diff-links ul li{
+   list-style: none;
+   display: inline-block;
+   padding: 15px;
+   margin-top: 5px;
+}
+.diff-links a{
+   text-decoration: none;
+   color: #020305;
+   font-family: "Plus Jakarta Sans", sans-serif;
+   font-size: 13px;
+}
+.lastpera{
+   text-align: start;
+   padding: 20px 0px;
+   margin-left: 70px;
+}
+.lastpera a{
+   text-decoration: none;
+   color: #5C5050;
+}
+
+}
+
+@media (max-width:767px) and (min-width:576px){
+    .links{
+        display: none;
+    }
+    .bars{
+        display: block;
+        margin: 25px 0px;
+    }
+    .bars img{
+        width: 40px;
+    }
+
+    /* TEXT AREA START */
+
+    .area-cantainer{
+        display: flex;
+        justify-content: center;
+        padding-top: 60px;
+    }
+    .area-box{
+        width: 90%;
+        height: 600px;
+        background-image: url(images/Rectangle\ 3.png);
+        background-position: center;
+        background-size: cover;
+        border-radius: 40px;
+    }
+    .area-head h1{
+        font-size: 54px;
+        font-weight: 800;
+        color: #ffff;
+        padding: 60px;
+    }
+    .man img{
+        width: 530px;
+        height: 530px;
+        position: absolute;
+        top: 400px;
+        left: 80px;
+    }
+    .ex-box{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 200px;
+        height: 125px;
+        position: absolute;
+        left: 370px;
+        padding: 15px 20px 0px;
+        border-radius: 24px;
+        box-shadow: 0px 4px 4px 0px #FFFFFF40;
+        box-shadow: 0px 20px 39px -12px #63757C66;
+        top: 605px;
+    }
+    .eximg{
+        display: flex;
+    }
+    .eximg p{
+        margin: 15px 0px 0px;
+    }
+    .eximg2{
+        margin-top: 20px;
+    }
+    .second-box{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 190px;
+        height: 145px;
+        position: absolute;
+        left: 60px;
+        padding: 20px 20px 0px;
+        box-shadow: 0px 20px 39px -12px #63757C66;
+        border-radius: 24px;
+        top: 680px;
+    }
+    .fimg{
+        display: flex;
+    }
+    .images{
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        margin: 20px 0px;
+    }
+    .images img{
+        width: 100px;
+    }
+    .two img{
+        width: 75px;
+        margin-top: -15px;
+    }
+    .fimg p{
+        margin: 15px 0px 0px;
+    }
+    .black{
+        position: absolute;
+        top: 880px;
+        left: 140px;
+    }
+    .black img{
+        width: 400px;
+    }
+    .desc p{
+        font-size: 15px;
+        font-weight: 500;
+        margin: 280px 75px 0px;
+    }
+    .btns{
+        width: 60%;
+        display: flex;
+        justify-content: space-between;
+        margin: 40px 75px 0px;
+    }
+    .fbtn{
+        border: 1px solid black;
+        background-color: black;
+        padding: 13px 35px;
+        border-radius: 10px;
+        box-shadow: 0px 19px 45px -10px #0D0F1280;
+    }
+    .fbtn a{
+        display: flex;
+        justify-content: center;
+        text-decoration: none;
+        color: #ffff;
+        margin-top: 3px;
+    }
+    .sbtn a{
+        text-decoration: none;
+        color: #020305;
+        font-size: 20px;
+        font-weight: 600px;
+        position: relative;
+        top: -13px;
+    }
+    .sbtn img{
+        margin: 5px 10px 0px;
+    }
+
+    /* LOGO SEACTONND */
+
+    .logo-cantainer{
+        display: flex;
+        justify-content: center;
+        margin-top: 120px;
+     }
+     .logo-box{
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+     }
+     .flogo img{
+        width: 170px;
+     }
+     .slogo img{
+        width: 114px;
+     }
+     .tlogo img{
+        width: 150px;
+     }
+     .dlogo img{
+        width: 170px;
+     }
+
+     .join-box{
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+     }
+     .other{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        width: 90%;
+        gap: 70px 0px;
+        margin-top: 50px;
+     }
+     .box1{
+        width: 250px;
+     }
+     .jhead h1{
+        color: #020305;
+        font-size: 54px;
+        font-weight: 800;
+     }
+     .jhead h4{
+        margin-top: 15px;
+        margin-left: 5px;
+        font-size: 22px;
+        font-weight: 800;
+        color: #020305;
+     }
+     .jdesc p{
+        margin: 15px 5px;
+        font-size: 13px;
+        font-weight: 500;
+        color: #171E27;
+     }
+     .jimg img{
+        width: 70px;
+     }
+
+     /* <!-- EARTH SECTIONG --> */
+
+     .earth-cantainer{
+        display: flex;
+        justify-content: center;
+        margin-top: 100px;
+     }
+     .earth-box{
+        width: 90%;
+        height: 300px;
+        background-image: url(images/Rectangle\ 8.png);
+        background-position: canter;
+        background-size: cover;
+        border-radius: 25px;
+        position: relative;
+     }
+     .earth-head h1{
+        color: #ffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 25px;
+        font-weight: 800;
+        margin-top: 90px;
+        text-align: center;
+     }
+     .moon{
+        width: 90%;
+        display: flex;
+        position: absolute;
+        top: 220px;
+        left: 30px;
+        justify-content: space-between;
+     }
+     .cantainerfirst{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 19%;
+        height: 120px;
+        box-shadow: 0px 20px 39px -12px #63757C33;
+        padding: 30px 30px 0px;
+        border-radius: 24px;
+     }
+     .chead h1{
+        color: #A9C2CB;
+        font-size: 25px;
+        font-weight: 800;
+     }
+     .tittle-head h4{
+        color: #020305;
+        font-size: 5px;
+        font-weight: 800;
+        margin-top: 15px;
+     }
+     .cantainerdesc p{
+        color: #171E27;
+        font-size: 5px;
+        font-weight: 500;
+        margin: 20px 0px;
+     }
+
+      /* <!-- EARTH2 CANTAINER --> */
+
+      .earth2-cantainer{
+        display: flex;
+        justify-content: center;
+        margin-top: 200px;
+     }
+     .earth2-box{
+        width: 90%;
+        height: 400px;
+        background-image: url(images/Rectangle\ 504.png);
+        background-position: center;
+        background-size: cover;
+        border-radius: 25px;
+        position: relative;
+     }
+     .earth2-head h1{
+        color: #fff;
+        margin: 80px 80px 0px;
+        font-size: 30px;
+        font-weight: 800;
+     }
+     .earth2-desc p{
+        color: #fff;
+        font-size: 9px;
+        font-weight: 400;
+        margin: 20px 80px 0px;
+     }
+     .sbar{
+        display: flex;
+        margin: 45px 80px 0px;
+        flex-direction: column;
+     }
+     .search{
+        border: 1px solid #fff;
+        background-color: #fff;
+        width: 80%;
+        padding: 18px;
+        border-radius: 13px;
+     }
+     .search input{
+        border: 0;
+        outline: none;
+        background: transparent;
+     }
+     .ebtn{
+        border: 1px solid #A9C2CB;
+        background-color: #A9C2CB;
+        width: 88%;
+        border-radius: 13px;
+        margin-left: 2px;
+        padding: 18px 0px;
+        margin-top: 10px;
+     }
+     .ebtn a{
+        text-decoration: none;
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        margin-top: -5px;
+     }
+
+     .footer{
+      display: flex;
+      justify-content: center;
+      margin-top: 80px;
+   }
+   .footer-box{
+      width: 90%;
+      display: flex;
+      justify-content: space-between;
+      flex-direction: column;
+   }
+   .ologo img{
+      width: 114px;
+      padding: 20px;
+   }
+   .flinks ul li{
+      display: inline-block;
+      list-style: none;
+      padding: 20px;
+      flex-direction: column;
+   }
+   .flinks a{
+      text-decoration: none;
+      color: #020305;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 13px;
+      flex-direction: column;
+   }
+   .diff-links ul li{
+      list-style: none;
+      display: inline-block;
+      padding: 15px;
+      margin-top: 5px;
+   }
+   .diff-links a{
+      text-decoration: none;
+      color: #020305;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 13px;
+   }
+   .lastpera{
+      text-align: start;
+      padding: 20px 0px;
+      margin-left: 50px;
+   }
+   .lastpera a{
+      text-decoration: none;
+      color: #5C5050;
+   }
+  
+  
+}
+
+@media (max-width:575px) and (min-width:320px){
+    .links{
+        display: none;
+    }
+    .bars{
+        display: block;
+        margin: 30px 0px;
+    }
+    .bars img{
+        width: 30px;
+    }
+    .logo img{
+        width: 120px;
+        margin: 8px 0px;
+    }
+
+    /* TEXT AREA START */
+
+    .area-cantainer{
+        display: flex;
+        justify-content: center;
+        padding-top: 60px;
+    }
+    .area-box{
+        width: 100%;
+        height: 600px;
+        background-image: url(images/Rectangle\ 3.png);
+        background-position: center;
+        background-size: cover;
+        border-radius: 40px;
+    }
+    .area-head h1{
+        font-size: 54px;
+        font-weight: 800;
+        color: #ffff;
+        padding: 60px;
+    }
+    .man img{
+        width: 530px;
+        height: 530px;
+        position: absolute;
+        top: 400px;
+        left: -30px;
+    }
+    .ex-box{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 130px;
+        height: 100px;
+        position: absolute;
+        left: 270px;
+        padding: 15px 20px 0px;
+        border-radius: 24px;
+        box-shadow: 0px 4px 4px 0px #FFFFFF40;
+        box-shadow: 0px 20px 39px -12px #63757C66;
+        top: 630px;
+    }
+    .eximg{
+        display: flex;
+    }
+    .eximg p{
+        margin: 15px 0px 0px;
+    }
+    .eximg2{
+        margin-top: 15px;
+    }
+    .eximg2 img{
+        width: 130px;
+    }
+    .second-box{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 170px;
+        height: 145px;
+        position: absolute;
+        left: 20px;
+        padding: 20px 20px 0px;
+        box-shadow: 0px 20px 39px -12px #63757C66;
+        border-radius: 24px;
+        top: 680px;
+    }
+    .fimg{
+        display: flex;
+    }
+    .images{
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        margin: 20px 0px;
+    }
+    .images img{
+        width: 100px;
+    }
+    .two img{
+        width: 75px;
+        margin-top: -15px;
+    }
+    .fimg p{
+        margin: 15px 0px 0px;
+    }
+    .black{
+        position: absolute;
+        top: 880px;
+        left: 40px;
+    }
+    .black img{
+        width: 400px;
+    }
+    .desc p{
+        font-size: 13px;
+        font-weight: 500;
+        margin: 270px 45px 0px;
+    }
+    .btns{
+        width: 60%;
+        display: flex;
+        justify-content: space-between;
+        margin: 30px 45px 0px;
+        flex-direction: column;
+    }
+    .fbtn{
+        border: 1px solid black;
+        background-color: black;
+        padding: 13px 35px;
+        width: 27%;
+        border-radius: 10px;
+        box-shadow: 0px 19px 45px -10px #0D0F1280;
+    }
+    .fbtn a{
+        display: flex;
+        justify-content: center;
+        text-decoration: none;
+        color: #ffff;
+        margin-top: 3px;
+    }
+    .sbtn a{
+        text-decoration: none;
+        color: #020305;
+        font-size: 20px;
+        font-weight: 600px;
+        position: relative;
+        top: -17px;
+    }
+    .sbtn img{
+        margin: 30px 10px 0px;
+    }
+
+    /* LOGO SEACTONND */
+
+    .logo-cantainer{
+        display: flex;
+        justify-content: center;
+        margin-top: 120px;
+     }
+     .logo-box{
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+     }
+     .flogo img{
+        width: 150px;
+     }
+     .slogo img{
+        width: 50px;
+     }
+     .tlogo img{
+        width: 100px;
+     }
+     .dlogo img{
+        width: 170px;
+     }
+
+
+     .join-box{
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+     }
+     .other{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        width: 90%;
+        gap: 70px 0px;
+        margin-top: 50px;
+     }
+     .box1{
+        width: 250px;
+     }
+     .jhead h1{
+        color: #020305;
+        font-size: 54px;
+        font-weight: 800;
+     }
+     .jhead h4{
+        margin-top: 15px;
+        margin-left: 5px;
+        font-size: 22px;
+        font-weight: 800;
+        color: #020305;
+     }
+     .jdesc p{
+        margin: 15px 5px;
+        font-size: 12px;
+        font-weight: 500;
+        color: #171E27;
+     }
+     .jimg img{
+        width: 70px;
+     }
+
+     /* <!-- EARTH SECTIONG --> */
+
+     .earth-cantainer{
+        display: flex;
+        justify-content: center;
+        margin-top: 100px;
+     }
+     .earth-box{
+        width: 100%;
+        height: 300px;
+        background-image: url(images/Rectangle\ 8.png);
+        background-position: canter;
+        background-size: cover;
+        border-radius: 25px;
+        position: relative;
+     }
+     .earth-head h1{
+        color: #ffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 23px;
+        font-weight: 800;
+        margin-top: 90px;
+        text-align: center;
+     }
+     .moon{
+        width: 100%;
+        display: flex;
+        position: absolute;
+        top: 220px;
+        left: 60px;
+        justify-content: space-between;
+        flex-direction: column;
+     }
+     .cantainerfirst{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 60%;
+        height: 230px;
+        box-shadow: 0px 20px 39px -12px #63757C33;
+        padding: 30px 30px 0px;
+        border-radius: 24px;
+     }
+     .chead h1{
+        color: #A9C2CB;
+        font-size: 45px;
+        font-weight: 800;
+     }
+     .tittle-head h4{
+        color: #020305;
+        font-size: 18px;
+        font-weight: 800;
+        margin-top: 15px;
+     }
+     .cantainerdesc p{
+        color: #171E27;
+        font-size: 14px;
+        font-weight: 500;
+        margin: 20px 0px;
+     }
+
+      /* <!-- EARTH2 CANTAINER --> */
+
+      .earth2-cantainer{
+        display: flex;
+        justify-content: center;
+        margin-top: 800px;
+     }
+     .earth2-box{
+        width: 100%;
+        height: 350px;
+        background-image: url(images/Rectangle\ 504.png);
+        background-position: center;
+        background-size: cover;
+        border-radius: 25px;
+        position: relative;
+     }
+     .earth2-head h1{
+        color: #fff;
+        margin: 40px 50px 0px;
+        font-size: 34px;
+        font-weight: 800;
+     }
+     .earth2-desc p{
+        color: #fff;
+        font-size: 10px;
+        font-weight: 400;
+        margin: 20px 50px 0px;
+     }
+     .sbar{
+        display: flex;
+        margin: 45px 50px 0px;
+        flex-direction: column;
+     }
+     .search{
+        border: 1px solid #fff;
+        background-color: #fff;
+        width: 90%;
+        padding: 18px;
+        border-radius: 13px;
+     }
+     .search input{
+        border: 0;
+        outline: none;
+        background: transparent;
+     }
+     .ebtn{
+        border: 1px solid #A9C2CB;
+        background-color: #A9C2CB;
+        width: 100%;
+        border-radius: 13px;
+        margin-left: 2px;
+        padding: 20px 0px;
+        margin-top: 10px;
+     }
+     .ebtn a{
+        text-decoration: none;
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        margin-top: -5px;
+     }
+
+     .footer-box{
+      width: 90%;
+      display: flex;
+      justify-content: space-between;
+      flex-direction: column;
+   }
+   .ologo img{
+      width: 114px;
+      padding: 20px;
+   }
+   .flinks ul li{
+      display: inline-block;
+      list-style: none;
+      padding: 20px;
+      flex-direction: column;
+   }
+   .flinks a{
+      text-decoration: none;
+      color: #020305;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 13px;
+   }
+   .diff-links ul li{
+      list-style: none;
+      display: inline-block;
+      padding: 15px;
+      margin-top: 5px;
+   }
+   .diff-links a{
+      text-decoration: none;
+      color: #020305;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 13px;
+   }
+   .lastpera{
+      text-align: start;
+      padding: 20px 0px;
+      margin-left: 40px;
+   }
+   .lastpera a{
+      text-decoration: none;
+      color: #5C5050;
+   }
+  
+  
+}
+
+@media (max-width:320px){
+    .links{
+        display: none;
+    }
+    .bars{
+        display: block;
+        margin: 20px 0px;
+    }
+    .bars img{
+        width: 20px;
+    }
+    .logo img{
+        width: 80px;
+    }
+    .logo{
+        padding: 25px 0px 0px;
+    }
+
+    /* TEXT AREA START */
+
+    .area-cantainer{
+        display: flex;
+        justify-content: center;
+        padding-top: 60px;
+    }
+    .area-box{
+        width: 100%;
+        height: 300px;
+        background-image: url(images/Rectangle\ 3.png);
+        background-position: center;
+        background-size: cover;
+        border-radius: 40px;
+    }
+    .area-head h1{
+        font-size: 25px;
+        font-weight: 800;
+        color: black;
+        padding: 30px;
+    }
+    .man img{
+        width: 200px;
+        height: 200px;
+        position: absolute;
+        top: 280px;
+        left: 30px;
+    }
+    .ex-box{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 75px;
+        height: 60px;
+        position: absolute;
+        left: 140px;
+        padding: 10px 10px 0px;
+        border-radius: 24px;
+        box-shadow: 0px 4px 4px 0px #FFFFFF40;
+        box-shadow: 0px 20px 39px -12px #63757C66;
+        top: 370px;
+    }
+    .eximg{
+        display: flex;
+        width: 20%;
+    }
+    .eximg img{
+        width: 15px;
+    }
+    .eximg p{
+        margin: 5px 0px 0px;
+        font-size: 10px;
+    }
+    .eximg2{
+        margin-top: 10px;
+    }
+    .eximg2 img{
+        width: 80px;
+    }
+    .second-box{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 80px;
+        height: 80px;
+        position: absolute;
+        left: 10px;
+        padding: 10px 10px 0px;
+        box-shadow: 0px 20px 39px -12px #63757C66;
+        border-radius: 24px;
+        top: 370px;
+    }
+    .fimg{
+        display: flex;
+    }
+    .images{
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        margin: 10px 0px;
+    }
+    .images img{
+        width: 50px;
+    }
+    .two img{
+        width: 30px;
+        margin-top: -2px;
+    }
+    .fimg p{
+        margin: 8px 0px 0px;
+        font-size: 10px;
+    }
+    .fimg img{
+        width: 5vh;
+    }
+    .black{
+        position: absolute;
+        top: 477px;
+        left: 30px;
+    }
+    .black img{
+        width: 200px;
+    }
+    .desc p{
+        font-size: 9px;
+        font-weight: 500;
+        margin: 130px 10px 0px;
+    }
+    .btns{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        margin: 30px 10px 0px;
+        flex-direction: column;
+    }
+    .fbtn{
+        border: 1px solid black;
+        background-color: black;
+        padding: 10px 15px;
+        width: 30%;
+        border-radius: 10px;
+        box-shadow: 0px 19px 45px -10px #0D0F1280;
+    }
+    .fbtn a{
+        display: flex;
+        justify-content: center;
+        text-decoration: none;
+        color: #ffff;
+        margin-top: 3px;
+        font-size: 15px;
+    }
+    .sbtn a{
+        text-decoration: none;
+        color: #020305;
+        font-size: 15px;
+        font-weight: 600px;
+        position: relative;
+        top: -6px;
+        margin-left: 5px;
+    }
+    .sbtn img{
+        margin: 15px 10px 0px;
+        width: 20px;
+    }
+
+    /* LOGO SEACTONND */
+
+    .logo-cantainer{
+        display: flex;
+        justify-content: center;
+        margin-top: 120px;
+     }
+     .logo-box{
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+     }
+     .flogo img{
+        width: 100px;
+     }
+     .slogo img{
+        width: 50px;
+     }
+     .tlogo img{
+        width: 80px;
+     }
+     .dlogo img{
+        width: 120px;
+     }
+
+
+     .join-box{
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+     }
+     .other{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        width: 90%;
+        gap: 70px 0px;
+        margin-top: 50px;
+     }
+     .box1{
+        width: 250px;
+     }
+     .jhead h1{
+        color: #020305;
+        font-size: 24px;
+        font-weight: 800;
+     }
+     .jhead h4{
+        margin-top: 15px;
+        margin-left: 5px;
+        font-size: 22px;
+        font-weight: 800;
+        color: #020305;
+     }
+     .jdesc p{
+        margin: 15px 5px;
+        font-size: 10px;
+        font-weight: 500;
+        color: #171E27;
+     }
+     .jimg img{
+        width: 70px;
+     }
+
+
+     /* <!-- EARTH SECTIONG --> */
+
+     .earth-cantainer{
+        display: flex;
+        justify-content: center;
+        margin-top: 100px;
+     }
+     .earth-box{
+        width: 100%;
+        height: 200px;
+        background-image: url(images/Rectangle\ 8.png);
+        background-position: canter;
+        background-size: cover;
+        border-radius: 25px;
+        position: relative;
+     }
+     .earth-head h1{
+        color: #ffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 14px;
+        font-weight: 800;
+        margin-top: 50px;
+        text-align: center;
+     }
+     .moon{
+        width: 100%;
+        display: flex;
+        position: absolute;
+        top: 140px;
+        left: 20px;
+        justify-content: space-between;
+        flex-direction: column;
+     }
+     .cantainerfirst{
+        border: 1px solid #ffff;
+        background-color: #ffff;
+        width: 60%;
+        height: 180px;
+        box-shadow: 0px 20px 39px -12px #63757C33;
+        padding: 30px 30px 0px;
+        border-radius: 24px;
+     }
+     .chead h1{
+        color: #A9C2CB;
+        font-size: 35px;
+        font-weight: 800;
+     }
+     .tittle-head h4{
+        color: #020305;
+        font-size: 12px;
+        font-weight: 800;
+        margin-top: 15px;
+     }
+     .cantainerdesc p{
+        color: #171E27;
+        font-size: 8px;
+        font-weight: 500;
+        margin: 20px 0px;
+     }
+
+     /* <!-- EARTH2 CANTAINER --> */
+
+     .earth2-cantainer{
+        display: flex;
+        justify-content: center;
+        margin-top: 700px;
+     }
+     .earth2-box{
+        width: 100%;
+        height: 400px;
+        background-image: url(images/Rectangle\ 504.png);
+        background-position: center;
+        background-size: cover;
+        border-radius: 25px;
+        position: relative;
+     }
+     .earth2-head h1{
+        color: #fff;
+        margin: 40px 10px 0px;
+        font-size: 30px;
+        font-weight: 800;
+     }
+     .earth2-desc p{
+        color: #fff;
+        font-size: 15px;
+        font-weight: 400;
+        margin: 20px 10px 0px;
+     }
+     .sbar{
+        display: flex;
+        margin: 45px 10px 0px;
+        flex-direction: column;
+     }
+     .search{
+        border: 1px solid #fff;
+        background-color: #fff;
+        width: 83%;
+        padding: 18px;
+        border-radius: 13px;
+     }
+     .search input{
+        border: 0;
+        outline: none;
+        background: transparent;
+     }
+     .ebtn{
+        border: 1px solid #A9C2CB;
+        background-color: #A9C2CB;
+        width: 98%;
+        border-radius: 13px;
+        margin-left: 2px;
+        padding: 18px 0px;
+        margin-top: 10px;
+     }
+     .ebtn a{
+        text-decoration: none;
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        margin-top: -5px;
+     }
+     .footer-box{
+      display: flex;
+      flex-direction: column;
+     }
+     .flinks ul li{
+      display: flex;
+      flex-direction: column;
+     }
+     .lastpera{
+      text-align: start;
+      margin-left: 30px;
+     }
+}
